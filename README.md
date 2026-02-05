@@ -21,20 +21,6 @@ Real-time detection of Personal Protective Equipment (PPE) using a custom-traine
 
 ---
 
-## 📂 Repository Structure
-```text
-PPE-yolo-object-detection/
-├─ PPE_DetectionYoloV8.py
-├─ README.md
-├─ .gitignore
-└─ assets/
-   └─ banner.png
-```
-
-> **Note:** Model weights (e.g., `*.pt`) and large media files (e.g., `*.mp4`, `*.mkv`) should be excluded via `.gitignore`.
-
----
-
 ## 🧠 Model
 This project uses a **custom YOLOv8** weights file (example: `best_m.pt`).
 
